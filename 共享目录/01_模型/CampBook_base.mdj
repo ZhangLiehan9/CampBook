@@ -1,0 +1,53 @@
+{
+  "_type": "Project",
+  "_id": "MxMpT26AWbRwasuMQKw=",
+  "name": "CampBook",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "qlib7t5mhwJQxsB4gSg=",
+      "_parent": {
+        "$ref": "MxMpT26AWbRwasuMQKw="
+      },
+      "name": "CampBook",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "Wpr87G18RLFnAjpVH5s=",
+          "_parent": {
+            "$ref": "qlib7t5mhwJQxsB4gSg="
+          },
+          "name": "01_UseCase",
+          "ownedElements": []
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "ILHQLLzHznY3+8YKYRM=",
+          "_parent": {
+            "$ref": "qlib7t5mhwJQxsB4gSg="
+          },
+          "name": "02_Analysis",
+          "ownedElements": []
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "vb5RK28AFNcaI33jfpQ=",
+          "_parent": {
+            "$ref": "qlib7t5mhwJQxsB4gSg="
+          },
+          "name": "03_Behavior",
+          "ownedElements": []
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "PmyMDpdM7EOa1sq2hXk=",
+          "_parent": {
+            "$ref": "qlib7t5mhwJQxsB4gSg="
+          },
+          "name": "04_Architecture",
+          "ownedElements": []
+        }
+      ]
+    }
+  ]
+}
