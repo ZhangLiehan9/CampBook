@@ -24,7 +24,7 @@
 
 **v2 布局重排说明**（仅改视图，不改任何模型元素）：类框按 5 组行带布局（列距 340、行距 460），两个外部接口视图移到画布右侧独立空白区；26 条连线全部为**多点正交折线**并统一 `lineStyle=0`（StarUML `EdgeView.LS_RECTILINEAR`，即 `Format | Line Style | Rectilinear`，快捷键 `Ctrl+L`），端点落在类框边缘、垂直段走列间隙、水平段走行间隙，**程序化校验穿过无关类框的采样点 0、非水平/垂直线段 0**；关系名与多重度标签的 `distance`/`edgePosition` 错开。接口视图补 `UMLNameCompartmentView` 与标签子视图（`«interface»` + 接口名），避免 StarUML 只显示空框。注意 `lineStyle=3` 是 `LS_CURVE`（曲线），会把折点插值成弧线导致连线乱穿，切勿使用。报告插图仍以 `图02_系统类图.png` 为准。
 
-**交付前推荐在 StarUML 内做一次官方自动布局**（只改视图坐标，不动模型元素）：打开 `图 2 系统类图` → 菜单 `Format | Layout | Auto`（或 `Left to Right` / `Top to Bottom`）→ 再 `Ctrl+A` 全选、`Ctrl+L` 设 Rectilinear 线型 → 保存。生成脚本用的是固定网格行带坐标，跨组关联会产生较长竖线；StarUML 的 `diagram-layout` 扩展用分层算法重排，观感优于硬编码坐标。执行后 `.mdj` 会被 StarUML 改写，需把最新版本同步回另一处副本与 `wlf` 分支。
+**v5 图 2 最终布局（2026-12-31 重排，交付前请勿再做自动布局）**：`CampBook_1231_B_v5.mdj` 的 `图 2 系统类图` 已按「稀疏均匀」目标重新排布——24 个类/接口框按 5 组行带放到统一网格（列距 480、行距 620，框宽 230，最小列间隙 250、行间隙 339），两个外部接口移到最右侧列的行间隙空白区；26 条连线全部为多点正交折线并统一 `lineStyle=0`，每条边分配独立的垂直/水平通道槽位，程序化校验**框重叠 0、穿框线段 0**；关系名标签定位在连线中间走廊段的中点（`edgePosition` / `distance` / `left` / `top` 四者一致），多重度标签定位在首段/末段距端点约 26px 处，即紧贴两端矩形；同名标签另做防重叠微调。**注意：`Format | Layout | Auto` 会重排全部坐标并把 `lineStyle` 改回曲线、令标签漂移，交付前不要执行**；如仅需统一线型，只做 `Ctrl+A` → `Ctrl+L`（Rectilinear）→ `Ctrl+S`。报告插图仍以 `图02_系统类图.png` 为准。
 
 **复用 C 的既有接口**：`IdentityAuthService`、`CampusPaymentService` 已在 `04_Architecture` 包中定义，图 2 只画 `UMLInterfaceView` 引用它们并画 `«use»` 依赖，**未重复建模**（符合 `CampBook-任务C-架构设计.md` 末尾要求）。
 
