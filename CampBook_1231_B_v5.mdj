@@ -46702,7 +46702,7 @@
 														"$ref": "WLF-B5-TRV-40708"
 													},
 													"edgePosition": 1,
-													"text": "createListing()"
+													"text": "publish()"
 												},
 												{
 													"_type": "EdgeLabelView",
@@ -47338,7 +47338,7 @@
 													"_parent": {
 														"$ref": "WLF-B5-TR-40655"
 													},
-													"name": "createListing()"
+													"name": "publish()"
 												}
 											]
 										},
@@ -51737,7 +51737,7 @@
 														"$ref": "WLF-B5-TRV-40988"
 													},
 													"edgePosition": 1,
-													"text": "cancelOrder() + restoreRequest()（E3）"
+													"text": "closeOrder() + restoreRequest()（E3）"
 												},
 												{
 													"_type": "EdgeLabelView",
@@ -52737,7 +52737,7 @@
 													"_parent": {
 														"$ref": "WLF-B5-TR-40894"
 													},
-													"name": "cancelOrder() + restoreRequest()（E3）"
+													"name": "closeOrder() + restoreRequest()（E3）"
 												}
 											]
 										},
